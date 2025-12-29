@@ -1,0 +1,1 @@
+ALLOWED_ROLES={"admin", "manager", "user"}
